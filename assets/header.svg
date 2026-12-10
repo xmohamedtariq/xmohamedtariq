@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mohammed Tariq — AI Solutions Developer</title>
+  <desc id="desc">Applied AI, engineering and innovation. Building reliable intelligent systems for real-world challenges.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11161D"/><stop offset="1" stop-color="#141E29"/></linearGradient>
+    <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#3486A8" stop-opacity="0.12"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7BC9DE" stroke-opacity=".07" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="298" rx="18"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="998" height="298" rx="18" fill="url(#bg)" stroke="#35424D" stroke-width="2"/>
+  <g clip-path="url(#clip)">
+    <rect x="760" width="240" height="300" fill="url(#grid)"/>
+    <g fill="none" stroke="#67C8E4" stroke-opacity=".17" stroke-width="1.25">
+      <circle cx="938" cy="151" r="113"/><circle cx="938" cy="151" r="80"/><circle cx="938" cy="151" r="47"/>
+      <path d="M825 151H1050 M938 39V263 M858 71L1018 231 M858 231L1018 71"/>
+    </g>
+    <g fill="#22D3EE" opacity=".65"><circle cx="858" cy="71" r="3"/><circle cx="825" cy="151" r="3"/><circle cx="938" cy="231" r="3"/></g>
+  </g>
+  <g transform="translate(38 31) scale(.86)">
+    <rect x="0" y="0" width="64" height="64" rx="10" fill="#18232C" stroke="#364A57"/>
+    <g fill="#f8f7f4" transform="translate(2.8723 37.2758) scale(0.036685 -0.036685)"><path d="M848 31H755V658H848V689H657L447 169L263 689H66V658H122C140 658 150 650 152 635V117C152 82 143 56 124 40C117 34 95 31 58 31V0H278V31C239 31 217 34 210 41C193 58 185 83 185 117V617L406 10L421 11L663 620V31H570V0H848Z"/><path transform="translate(886 0)" d="M642 689H40L38 486H67C73 545 89 588 114 613C139 638 185 653 250 656L295 658V31H202V0H480V31H386V658L432 656C497 653 543 638 569 611C595 584 610 543 614 486H644Z"/></g>
+    <path d="M37 48h20" stroke="#22d3ee" stroke-width="2.5"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="109" y="52" font-size="14" fill="#A7B8C6" letter-spacing="2">APPLIED AI / ENGINEERING / INNOVATION</text>
+    <text x="109" y="74" font-size="11" fill="#8295A4" letter-spacing="1.3">INDEPENDENT PROJECTS &amp; SELECTED WORK</text>
+    <text x="39" y="137" font-size="52" font-weight="700" fill="#F8F7F4" letter-spacing="-1.6">Mohammed Tariq</text>
+    <text x="41" y="176" font-size="26" font-weight="600" fill="#22D3EE">AI Solutions Developer</text>
+    <text x="41" y="211" font-size="20" fill="#C1CDD6">Building reliable intelligent systems for real-world challenges.</text>
+    <path d="M41 232H960" stroke="#35424D"/>
+    <g font-size="14" fill="#C2D9E5" text-anchor="middle">
+      <rect x="41" y="249" width="113" height="29" rx="7" fill="#14232D" stroke="#395260"/><text x="97.5" y="268">Agentic AI</text>
+      <rect x="164" y="249" width="62" height="29" rx="7" fill="#14232D" stroke="#395260"/><text x="195" y="268">RAG</text>
+      <rect x="236" y="249" width="66" height="29" rx="7" fill="#14232D" stroke="#395260"/><text x="269" y="268">MCP</text>
+      <rect x="312" y="249" width="157" height="29" rx="7" fill="#14232D" stroke="#395260"/><text x="390.5" y="268">Machine Learning</text>
+      <rect x="479" y="249" width="135" height="29" rx="7" fill="#14232D" stroke="#395260"/><text x="546.5" y="268">Data Analytics</text>
+    </g>
+    <text x="959" y="269" font-size="12" text-anchor="end" fill="#92A9B7" letter-spacing="1.2">INTELLIGENCE WITH PURPOSE</text>
+  </g>
+  <rect x="41" y="292" width="918" height="2" fill="url(#accent)"/>
+</svg>
